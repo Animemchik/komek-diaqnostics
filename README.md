@@ -1,0 +1,2 @@
+# Komek-diaqnostics
+Komek is a Rust library that provides tools for generating diagnostics and error messages in a structured and user-friendly manner. It aims to simplify the process of creating informative diagnostics for Rust applications, making it easier for developers to understand and resolve issues in their code.
